@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1rn6ho1e1624"
-path="res://.godot/imported/Run 01.png-098432c9aabb0f123116b960555a0308.ctex"
+uid="uid://b8qurfujy3orc"
+path="res://.godot/imported/Run 01.png-f94bf9141f53fb69b4054daf9bc8aae8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 01.png"
-dest_files=["res://.godot/imported/Run 01.png-098432c9aabb0f123116b960555a0308.ctex"]
+source_file="res://Assets/Treasure Hunters/Captain Clown Nose/Sprites/Dust Particles/Run 01.png"
+dest_files=["res://.godot/imported/Run 01.png-f94bf9141f53fb69b4054daf9bc8aae8.ctex"]
 
 [params]
 
