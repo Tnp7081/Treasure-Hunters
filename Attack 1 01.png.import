@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vb87rmafqjjh"
-path="res://.godot/imported/Attack 1 01.png-11174f3056333c3fbadb6d91efe0c8d4.ctex"
+uid="uid://dlkhkrq2vnai4"
+path="res://.godot/imported/Attack 1 01.png-b1cf000ed6cd4e1b0811f9121d596087.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose with Sword/15-Attack 1/Attack 1 01.png"
-dest_files=["res://.godot/imported/Attack 1 01.png-11174f3056333c3fbadb6d91efe0c8d4.ctex"]
+source_file="res://Assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Sword Effects/24-Attack 1/Attack 1 01.png"
+dest_files=["res://.godot/imported/Attack 1 01.png-b1cf000ed6cd4e1b0811f9121d596087.ctex"]
 
 [params]
 
